@@ -1,0 +1,4 @@
+Fonts bundled with goski are licensed under the SIL Open Font License 1.1 (full text in OFL-IBMPlexMono.txt).
+IBM Plex Mono: see the header of OFL-IBMPlexMono.txt.
+Instrument Serif: Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
+Inter: Copyright 2016-2023 The Inter Project Authors (https://github.com/rsms/inter)

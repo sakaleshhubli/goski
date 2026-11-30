@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>goski: Go ASCII image converter</title>
+<meta name="description" content="goski (go ascii) turns images into ASCII art. Built in Go. Export text, HTML or PNG.">
+<script>
+  // Set the theme before first paint so there is no flash.
+  (function () {
+    var t = null
+    try { t = localStorage.getItem('goski-theme') } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    document.documentElement.dataset.theme = t
+  })()
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23212121'/%3E%3Cpath d='M4 4h8v8H4z' fill='%23FFAB40'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/app-221dea0928.css">
+</head>
+<body>
+<div id="root"></div>
+<noscript>goski needs JavaScript to convert images in your browser.</noscript>
+<script src="/assets/app-d9e4fccc71.js" defer></script>
+</body>
+</html>
